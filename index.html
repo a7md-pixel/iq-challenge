@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#10182b"><meta name="description" content="IQ CHALLENGE - تحدّى ذكاءك"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="IQ Challenge"><link rel="icon" type="image/svg+xml" href="assets/icon.svg">
+<link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="styles.css">
+<title>IQ CHALLENGE | تحدّى ذكاءك</title>
+</head>
+<body>
+<div class="app-shell">
+<header class="topbar"><div class="brand"><div class="logo">IQ</div><div><b>IQ CHALLENGE</b><small data-i18n="tagline">تحدّى عقلك.. وتفوّق على الجميع</small></div></div>
+<div class="top-actions"><button class="icon-btn" id="langBtn" aria-label="Language">EN</button><button class="icon-btn" id="profileBtn" aria-label="Profile">👤</button></div></header>
+<main id="app">
+<section class="hero"><div><span class="eyebrow" data-i18n="welcome">مرحباً بك في عالم التحدي</span><h1 data-i18n="headline">هل أنت مستعد لاختبار ذكائك؟</h1><p data-i18n="subhead">أسئلة، منافسات، وإنجازات تنتظرك.</p></div><div class="hero-orb">🧠</div></section>
+<section class="stats"><article><small data-i18n="points">نقاطك</small><strong id="points">0 XP</strong></article><article><small data-i18n="level">المستوى</small><strong id="level">1</strong></article><article><small data-i18n="streak">سلسلة الأيام</small><strong id="streak">0 🔥</strong></article></section>
+<h2 data-i18n="choose">اختر تحديك</h2>
+<section class="tiles">
+<button class="tile blue" data-action="friends"><span>👥</span><b data-i18n="friends">تحدي الأصدقاء</b><small data-i18n="friendsDesc">نافس صديقك برابط خاص</small></button>
+<button class="tile purple" data-action="daily"><span>📅</span><b data-i18n="daily">تحدي اليوم</b><small data-i18n="dailyDesc">10 أسئلة مشتركة يومياً</small></button>
+<button class="tile gold" data-action="leaders"><span>🏆</span><b data-i18n="leaders">المتصدرون</b><small data-i18n="leadersDesc">ترتيب هذا الأسبوع</small></button>
+<button class="tile green" data-action="solo"><span>🧩</span><b data-i18n="solo">اللعب الفردي</b><small data-i18n="soloDesc">اختبر معلوماتك</small></button>
+</section>
+<section class="panel"><div class="section-head"><h2 data-i18n="quick">إنجازاتك</h2><span class="pill">BETA</span></div><div class="achievement-row"><span>⭐</span><div><b data-i18n="firstSteps">البداية القوية</b><small data-i18n="firstStepsDesc">أكمل أول جولة لك</small></div><strong id="rounds">0/1</strong></div></section>
+<p class="footnote" data-i18n="demoNote">وضع تجريبي محلي: لحفظ الحسابات والمنافسات بين أجهزة مختلفة، يلزم ربط مشروع Supabase الخاص بالتطبيق.</p>
+</main>
+<nav class="bottom-nav"><button class="active" data-nav="home">⌂<small data-i18n="home">الرئيسية</small></button><button data-nav="friends">♧<small data-i18n="friends">الأصدقاء</small></button><button data-nav="leaders">♛<small data-i18n="leaders">المتصدرون</small></button><button data-nav="profile">☺<small data-i18n="profile">حسابي</small></button></nav>
+</div>
+<div id="modal" class="modal hidden" role="dialog" aria-modal="true"><div class="modal-card"><button class="close" id="closeModal">×</button><div id="modalContent"></div></div></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="config.js"></script><script src="questions.js"></script><script src="app.js"></script>
+</body></html>
